@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/780497250515534520/1b46ea2078d04ef9be9fc4edeaa46ffc/artifacts
+end_time: 1771108168029
+entry_point_name: ''
+experiment_id: '780497250515534520'
+lifecycle_stage: active
+run_id: 1b46ea2078d04ef9be9fc4edeaa46ffc
+run_name: grandiose-wasp-368
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771108166965
+status: 3
+tags: []
+user_id: Mohit Deswal

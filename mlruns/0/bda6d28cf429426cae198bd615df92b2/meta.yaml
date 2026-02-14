@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/bda6d28cf429426cae198bd615df92b2/artifacts
+end_time: 1771107937495
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bda6d28cf429426cae198bd615df92b2
+run_name: invincible-koi-635
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771107898057
+status: 3
+tags: []
+user_id: Mohit Deswal

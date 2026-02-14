@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/780497250515534520/465d9e0d9dd6429d8dfba3848298daab/artifacts
+end_time: 1771108519711
+entry_point_name: ''
+experiment_id: '780497250515534520'
+lifecycle_stage: active
+run_id: 465d9e0d9dd6429d8dfba3848298daab
+run_name: vaunted-sheep-175
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771108509663
+status: 3
+tags: []
+user_id: Mohit Deswal
